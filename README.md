@@ -162,17 +162,6 @@ The current RFM model requires manual refresh to maintain statistical validity. 
 
 ---
 
-## Technical Implementation
-
-### Stack
-| Layer | Technology | Purpose |
-|---|---|---|
-| **Data Modeling** | Power BI Desktop (.pbix) | Star schema with Customer, Transaction, Date, and Product dimensions |
-| **Behavioral Engine** | DAX — PERCENTILEX.INC, CALCULATE, SUMX | Population-relative RFM scoring; time intelligence |
-| **Source Data** | Excel (.xlsx) — 1,000 customer records | Transactions, demographics, channel, category |
-| **Visualization** | Native Power BI + Zebra BI Tables visual | Standard charts + enterprise-grade variance tables |
-| **Interactivity** | Cross-filter slicers (Segment, Category, Channel) | Single-click drill from portfolio to individual customer |
-
 ### Data Model Architecture
 ```
 Fact_Transactions
