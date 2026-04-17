@@ -147,18 +147,9 @@ The current RFM model requires manual refresh to maintain statistical validity. 
 
 ## 🎬 Video Walkthrough
 
-**Runtime:** 2 minutes | **Format:** Executive Briefing
+[![Watch the Dashboard Walkthrough](customer - https://drive.google.com/file/d/1eJlJFY85kSg3FaS4M-zl2STBSLedudWs/view?usp=drivesdk)
 
-[![Watch the Dashboard Walkthrough](images/dashboard_screenshot.png)](YOUR_VIDEO_LINK_HERE)
 
-> *Replace `YOUR_VIDEO_LINK_HERE` with your YouTube/Loom/Vimeo URL*
-
-**Narrative Arc:**
-- **0:00–0:20** — The Strategic Hook: $786K revenue, 0.87% margin, 372 customers at the door
-- **0:20–0:45** — Technical Architecture: RFM Scoring Engine, PERCENTILEX.INC quintile logic
-- **0:45–1:20** — Visual Diagnostics: Channel volatility, whale-going-silent pattern, CLV concentration
-- **1:20–1:50** — Surgical Strike Recommendations: Defend ($100K protection) + Grow ($55K lift)
-- **1:50–2:00** — Executive Close: Blueprint from reactive firefighting to proactive growth
 
 ---
 
@@ -195,8 +186,6 @@ Calculated Table: RFM_Scores
 │   └── customer_transactions.xlsx                  # Source dataset — 1,000 customer records
 ├── 📂 images/
 │   └── dashboard_screenshot.png                    # Full dashboard preview
-├── 📂 video/
-│   └── executive_walkthrough_2min.mp4              # 2-minute storytelling walkthrough
 └── 📄 README.md                                    # This document
 ```
 
